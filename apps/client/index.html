@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FewStrokes</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main>
+    <h1>FewStrokes</h1>
+    <p class="tagline">Make it. In fewer strokes.</p>
+    <label>Player name <input id="name" maxlength="32" value="guest" /></label>
+    <section class="board">
+      <canvas id="canvas" width="360" height="540"></canvas>
+      <p id="stats"></p>
+      <p id="error" class="error"></p>
+      <div class="actions">
+        <button id="clear">Clear</button>
+        <button id="submit">Submit attempt</button>
+      </div>
+    </section>
+    <section class="leaderboard">
+      <h2>Top attempts</h2>
+      <div id="leaderboard"></div>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

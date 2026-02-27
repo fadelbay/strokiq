@@ -1,0 +1,9 @@
+{
+  "name": "fewstrokes",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node apps/api/src/server.mjs",
+    "test": "NODE_ENV=test node --test apps/api/test/server.test.mjs"
+  }
+}
